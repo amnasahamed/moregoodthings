@@ -1,0 +1,23 @@
+{
+  "name": "more-good-things",
+  "version": "1.0.0",
+  "description": "The parent company behind InviteStory, WonderKind, CloseList, WebTally and Vowvel",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/outfit": "^5.3.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "vite": "^8.3.2"
+  },
+  "private": true
+}

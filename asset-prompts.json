@@ -1,0 +1,46 @@
+{
+  "generator": "Built-in image_gen",
+  "style": "Tactile paper and matte clay, cobalt blue and apricot, soft natural light",
+  "assets": [
+    {
+      "name": "hero-good-things",
+      "prompt": "Use case: stylized-concept. Asset type: square website hero illustration for More Good Things, a parent company of thoughtful digital products. Create a sophisticated tactile miniature still life made of hand-shaped matte clay and layered colored paper: a cobalt blue open doorway arch, a folded apricot invitation envelope, a small sage-green leafy sprout, a rounded cobalt speech bubble, a cream miniature notebook, and an apricot sun disc, arranged as one beautiful balanced sculptural composition. A curved apricot ribbon connects the objects, suggesting bringing people and ideas together. Warm off-white #faf9f5 seamless studio backdrop with subtle paper grain, cobalt #375bab and apricot #eda654 dominant, muted sage accents. Soft sunlight from upper left, gentle believable contact shadows, organic imperfect edges, premium art direction, playful but mature. Front three-quarter viewpoint, full objects visible with 12 percent breathing room. No people, no text, no letters, no logos, no gradients, no shiny plastic, no UI. Square composition."
+    },
+    {
+      "name": "brand-invitestory",
+      "prompt": "Use case: stylized-concept. Asset type: landscape website brand illustration about digital wedding invitations. A beautifully crafted tactile paper still life: an open ivory invitation envelope with scalloped apricot paper liner, a blank cobalt-blue invitation card emerging, delicate paper marigold blossoms and muted sage leaves arranged around it, tiny abstract clay hearts. No text on card. Refined handmade paper-cut and matte clay miniature aesthetic, organic edges and visible paper fibers. Warm cream #faf9f5 seamless studio backdrop, cobalt #375bab and apricot #eda654 palette with muted sage. Soft upper-left sunlight, gentle shadows, warm human mood. Centered full composition occupying center 70 percent; generous unobstructed margins for cropping. Landscape 3:2 aspect ratio. No text, letters, logos, people, phones or UI."
+    },
+    {
+      "name": "brand-wonderkind",
+      "prompt": "Use case: stylized-concept. Asset type: landscape website brand illustration about parents answering children's big questions. A tactile miniature paper-and-clay storybook scene: one large sage-green speech bubble and a smaller apricot speech bubble gently facing each other, a warm ivory crescent moon above, a tiny cobalt-blue star and a miniature open blank book below. Warm supportive mood, playful curiosity, gentle rounded organic shapes, mature premium illustration not nursery clipart. Off-white #faf9f5 seamless studio backdrop, cobalt #375bab, apricot #eda654, muted sage green. Matte hand-shaped clay, thick cut paper, visible fibers, upper-left soft studio sunlight, realistic soft contact shadows. Landscape 3:2, centralized composition in center 70 percent with generous crop margins. No text, no glyphs, no logos, no people, no medical symbols or UI."
+    },
+    {
+      "name": "brand-closelist",
+      "prompt": "Use case: stylized-concept. Asset type: landscape website brand illustration about organizing wedding guests and personal invitations. Tactile matte clay and layered paper still life showing five rounded abstract person-shaped clay tokens in cobalt blue and apricot, gathered beside a cream guest-list notebook with three simple blue line marks and small apricot checkmarks, a tiny paper envelope and sage leaf. Person tokens have no detailed faces. Ordered calm composition with pleasing balance, sophisticated handmade craft aesthetic. Background pale powder blue #eef0f5, primary cobalt #375bab and apricot #eda654, restrained sage. Soft sunlight upper left, subtle paper fibers and natural contact shadows. Landscape 3:2, objects entirely visible, central 70 percent, generous crop margins. No words, letters, numbers, logos, phone mockups or readable UI."
+    },
+    {
+      "name": "brand-wedtally",
+      "prompt": "Use case: stylized-concept. Asset type: landscape website brand illustration about wedding planning. Premium tactile paper-and-matte-clay miniature of a simple elegant Indian wedding mandap arch with ivory drapes, cobalt-blue pillars, apricot marigold garlands and a small blank ivory planning calendar in foreground. Calendar shows a simple grid without numbers or letters, one apricot heart on a square. Two small sage leaves soften the composition. Joyful but calm, sophisticated sculptural still life, handmade organic edges, paper fibers, natural soft shadows. Background warm pale peach #f1e4dc, palette cobalt #375bab, apricot #eda654, ivory, muted sage. Soft sunlight upper left. Landscape 3:2, centralized composition in center 70 percent, full objects visible with generous crop margins. No people, no text, no letters, no logos, no ornate gold or photorealism."
+    },
+    {
+      "name": "brand-vowvel",
+      "prompt": "Use case: stylized-concept. Asset type: landscape website brand illustration about personalized wedding invitations. A tactile ivory folded paper invitation opening like a small theater, revealing a miniature botanical garden of cobalt-blue blooms, apricot flowers and muted sage leaves, a small unlettered apricot wax seal resting in front. Beautiful layered paper construction and matte hand-shaped clay, premium sculptural craft aesthetic, romantic yet modern, organic edges and visible paper fibers. Warm buttery ivory #f6eddb seamless background, cobalt #375bab and apricot #eda654 palette. Soft studio sunlight from upper left and gentle natural contact shadows. Landscape 3:2, central 70 percent composition, all objects visible and generous crop margins. No readable text, no lettering, no logos, no people, no phone mockups."
+    },
+    {
+      "name": "story-made-with-care",
+      "prompt": "Use case: stylized-concept. Asset type: landscape website company-story illustration for a family of thoughtful digital products. A tactile handcrafted miniature landscape with three little cobalt-blue and apricot houses connected by an organically curved paper path, a small sage tree, a cream arched bridge, and one warm apricot sun. Symbol of a home for thoughtful ideas and human connection. Sophisticated matte clay and layered thick paper illustration, organic imperfect edges, tiny visible paper fibers, no toy-like plastic shine. Seamless pale blue #eef0f5 backdrop, cobalt #375bab, apricot #eda654, ivory, sage. Soft upper-left sunlight, natural subtle contact shadows, peaceful generous open space. Landscape 3:2 aspect, centered composition, objects fully visible. No people, no text, no letters, no logos, no UI."
+    },
+    {
+      "name": "contact-conversation",
+      "prompt": "Use case: stylized-concept. Asset type: square website contact-section illustration. Two rounded sculptural speech bubbles made of textured folded paper, one cobalt #375bab and one apricot #eda654, leaning gently toward each other beside a small sage leafy sprout. A little cream envelope rests at their base. Sophisticated warm tactile paper-and-matte-clay still life with organic handmade edges, soft paper fibers, realistic soft upper-left sunlight and contact shadows. Seamless warm off-white #faf9f5 background. Friendly mature premium art direction. Square composition, objects centered with 15 percent breathing room. No text, no punctuation, no letters, no logos, no faces or UI."
+    },
+    {
+      "name": "texture-warm-paper",
+      "prompt": "Use case: stylized-concept. Asset type: subtle full-bleed seamless-looking website background texture. Macro overhead view of natural fine warm off-white handmade paper, exact overall color approximately #faf9f5, extremely subtle fine organic cellulose fibers and restrained soft grain. Uniform even lighting, no vignette, no shadows, no objects, no creases, no text, no marks, no borders. Low contrast, calm clean texture suitable behind readable website text. Square composition, surface fills entire frame edge to edge."
+    },
+    {
+      "name": "texture-blue-paper",
+      "prompt": "Use case: stylized-concept. Asset type: subtle full-bleed website section background texture. Macro overhead view of fine pale powder-blue handmade paper, overall color #eef0f5, extremely subtle organic fine fibers and restrained soft grain. Uniform even lighting, no vignette, no shadows, no objects, no creases, no text, no marks, no borders. Low contrast calm clean texture suitable behind readable website text. Square composition, surface fills entire frame edge to edge."
+    }
+  ]
+}
