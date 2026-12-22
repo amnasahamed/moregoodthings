@@ -4,12 +4,22 @@ function setMenu(open) {
   $("#links").classList.toggle("open", open);
   menu.setAttribute("aria-expanded", String(open));
 }
-menu.onclick = () => setMenu(menu.getAttribute("aria-expanded") !== "true");
+menu.onclick = () => {
+  const open = menu.getAttribute("aria-expanded") !== "true";
+  setMenu(open);
+  if (open) $("#links a").focus();
+};
+document.addEventListener("focusin", (e) => {
+  if (!e.target.closest("#links, #menu")) setMenu(false);
+});
 document.addEventListener("click", (e) => {
   if (!menu.contains(e.target)) setMenu(false);
 });
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") setMenu(false);
+  if (e.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+    setMenu(false);
+    menu.focus();
+  }
 });
 const steps = document.querySelectorAll("[data-screen]");
 steps.forEach(
@@ -77,7 +87,7 @@ sample.onclick = (e) => {
   if (action === "restart") choices = [];
   if (action === "sent" || action === "skip") choices.push(action);
   preview(action === "preview");
-  sample.querySelector(".pill").focus({ preventScroll: true });
+  sample.querySelector(".pill").focus();
 };
 document.querySelectorAll("[data-demo]").forEach(
   (button) =>

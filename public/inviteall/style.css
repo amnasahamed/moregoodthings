@@ -26,6 +26,7 @@
   box-sizing: border-box;
 }
 :root {
+  --header-height: 98px;
   --ink: #361c27;
   --wine: #8e203c;
   --rose: #b3334b;
@@ -49,12 +50,27 @@ summary {
   font:
     700 15px Nunito,
     sans-serif;
-  transition: 0.2s;
+  transition:
+    color 0.2s,
+    background-color 0.2s,
+    transform 0.2s;
 }
 button {
   padding: 0;
   border: none;
   background: none;
+}
+.skip {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  padding: 12px;
+  background: white;
+  z-index: 5;
+}
+.skip:not(:focus) {
+  transform: translateY(-200%);
+  transition: none;
 }
 button:focus-visible,
 a:focus-visible,
@@ -63,8 +79,7 @@ summary:focus-visible {
   outline-offset: 5px;
 }
 button svg,
-a svg,
-.availability svg {
+a svg {
   width: 20px;
   height: 20px;
 }
@@ -78,6 +93,7 @@ summary:hover {
   margin: auto;
 }
 .mast {
+  padding-top: var(--header-height);
   background:
     radial-gradient(
       ellipse 48% 77% at 76% 53%,
@@ -95,7 +111,6 @@ nav,
 .pill,
 .actions,
 .actions a,
-.availability,
 .kicker,
 .textlink,
 footer .wrap {
@@ -103,9 +118,10 @@ footer .wrap {
   align-items: center;
 }
 header {
-  height: 98px;
+  height: var(--header-height);
   justify-content: space-between;
-  position: relative;
+  position: absolute;
+  inset: 0 0 auto;
   z-index: 4;
 }
 .brand {
@@ -212,14 +228,40 @@ p {
 .actions a svg {
   transform: rotate(90deg);
 }
-.availability {
-  margin-top: 23px;
-  gap: 9px;
+.intro .demo-hint {
+  margin: 16px 0 0;
   font-size: 14px;
-  color: #795d63;
+  color: #705058;
+  max-width: none;
 }
-.availability svg {
-  width: 16px;
+.highlights {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 26px 0;
+  list-style: none;
+  border-bottom: 1px solid var(--line);
+}
+.highlights li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 0 2%;
+  text-wrap: balance;
+}
+.highlights li + li {
+  border-left: 1px solid var(--line);
+}
+.highlights svg {
+  flex: none;
+  width: 23px;
+  fill: none;
+  stroke: var(--wine);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 .art {
   position: relative;
@@ -330,7 +372,7 @@ dialog .kicker {
   display: block;
   border: 6px solid white;
   width: 62%;
-  margin: 0 auto -7%;
+  margin: 0 auto 24px;
   border-radius: 36px;
   box-shadow: 0 6px 36px #75243b30;
 }
@@ -425,7 +467,31 @@ details[open] summary:after {
 details p {
   margin-top: 0;
 }
+#faq .kicker {
+  margin-bottom: 16px;
+}
+.closing {
+  background:
+    radial-gradient(ellipse at top, #ffe3de, transparent 70%), #fff4ee;
+  padding: 64px 5%;
+}
+.closing img {
+  border-radius: 25%;
+}
+.closing h2 {
+  margin-top: 14px;
+  text-wrap: balance;
+}
+.closing p {
+  max-width: 420px;
+  margin: 18px auto 26px;
+  text-wrap: balance;
+}
+.closing button {
+  margin: auto;
+}
 footer {
+  border-top: 1px solid var(--line);
   background: #fff0ec;
   padding: 35px 0;
 }
@@ -493,10 +559,11 @@ dialog .pill {
 }
 dialog .actions {
   justify-content: center;
-  margin-top: 21px;
+  margin-top: 10px;
 }
 dialog .actions button {
   color: var(--wine);
+  min-height: 44px;
   text-decoration: underline;
 }
 @media (max-width: 1000px) {
@@ -525,8 +592,8 @@ dialog .actions button {
   }
 }
 @media (max-width: 760px) {
-  header {
-    height: 76px;
+  :root {
+    --header-height: 76px;
   }
   .brand {
     gap: 6px;
@@ -556,7 +623,8 @@ dialog .actions button {
     display: grid;
     gap: 5px;
     place-content: center;
-    width: 38px;
+    order: 2;
+    width: 44px;
     height: 44px;
   }
   #menu i {
@@ -564,18 +632,20 @@ dialog .actions button {
     height: 1.8px;
     background: var(--ink);
   }
-  .small {
+  header .small {
+    order: 1;
     margin-left: auto;
     margin-right: 6px;
     font-size: 13px;
-    padding: 10px 14px;
+    padding: 10px 12px;
+    min-height: 44px;
     gap: 6px;
   }
   .hero {
     display: flex;
     flex-direction: column;
     text-align: center;
-    padding: 42px 0 54px;
+    padding: 26px 0 44px;
   }
   .mast {
     background:
@@ -583,6 +653,12 @@ dialog .actions button {
       linear-gradient(120deg, #fffcf7, #fff0ed);
   }
   .intro .kicker {
+    justify-content: center;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    margin-bottom: 14px;
+  }
+  .intro .kicker span {
     display: none;
   }
   h1 {
@@ -590,21 +666,40 @@ dialog .actions button {
     margin: 0 auto 20px;
   }
   .intro p {
+    text-wrap: balance;
     font-size: 16px;
     margin: 0 auto 24px;
     max-width: 385px;
     width: 98%;
   }
-  .intro .actions,
-  .availability {
+  nav a {
+    padding: 12px;
+  }
+  nav {
+    gap: 0;
+  }
+  .intro .actions {
     justify-content: center;
   }
   .actions {
     gap: 22px;
   }
-  .availability {
-    margin-top: 16px;
+  .intro .demo-hint {
+    margin: 14px auto 0;
     font-size: 13px;
+    text-wrap: balance;
+  }
+  .highlights {
+    display: grid;
+    justify-content: center;
+    gap: 15px;
+  }
+  .highlights li {
+    font-size: 14px;
+    padding: 0;
+  }
+  .highlights li + li {
+    border: 0;
   }
   .art {
     width: min(88vw, 475px);
@@ -642,7 +737,6 @@ dialog .actions button {
   }
   .stage img {
     width: 58%;
-    margin-bottom: -35%;
     border-radius: 26px;
   }
   .steps button[data-screen] {
@@ -686,9 +780,16 @@ dialog .actions button {
 @media (max-width: 370px) {
   .actions {
     gap: 12px;
+    flex-wrap: wrap;
   }
   .pill {
     padding: 12px 14px;
+  }
+  .brand img + img {
+    width: 76px;
+  }
+  header .small {
+    padding-inline: 10px;
   }
   .small svg {
     display: none;
